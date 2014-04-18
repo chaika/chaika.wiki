@@ -15,3 +15,9 @@
 
 ## 開発者の方向け
 - [[開発者向けの変更点一覧|開発者向けの変更点一覧]]: 開発者に影響する chaika の各バージョンの変更点が記載されています。開発版の変更点も随時反映していく予定ですので、ご確認お願いいたします。
+
+### bbs2chreader の仕様について
+まだ chaika の仕様をまとめることができていないため、bbs2chreader Wiki より技術的資料を挙げておきます。chaika では変更されている部分もありますのでご注意ください。
+
+- [ファイルの仕様](http://bbs2ch.sourceforge.jp/?page=FileSpec)
+- [スキンの仕様](http://bbs2ch.sourceforge.jp/?page=SkinSpec)
