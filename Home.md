@@ -6,13 +6,13 @@
 
 を主に扱う wiki です。
 
-追加して欲しい内容や誤っている内容などがありましたら、遠慮なく編集していただけると幸いです。編集できない/したくない場合には[Issues](https://github.com/chaika/chaika/issues)に投稿するか、スレッドに書き込んでください。
+追加して欲しい内容や誤っている内容などがありましたら、遠慮なく編集していただけると幸いです。Pull Request, [Issues](https://github.com/chaika/chaika/issues)への投稿, スレッドへの書き込みによる加筆修正も大歓迎です。
 
 また、ここに無い情報でも [bbs2chreader Wiki](http://bbs2ch.sourceforge.jp/) にはあるかもしれませんので、そちらもご参照ください。
 
 ## ユーザーの方向け
 ### マニュアル
-現在準備中です。
+- [[スキン|スキン]]
 
 ### Tips
 - [Tips - chaika / tabunfirefox](http://tabunfirefox.web.fc2.com/tips/chaika.html): 他のアドオンとの組み合わせを含めた使用方法が分かりやすく記載されています。
