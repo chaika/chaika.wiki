@@ -15,6 +15,7 @@
 - [[スキン|スキン]]
 
 ### Tips
+- [[機能が足りないと思ったら/カスタマイズ|カスタマイズ]]
 - [Tips - chaika / tabunfirefox](http://tabunfirefox.web.fc2.com/tips/chaika.html): 他のアドオンとの組み合わせを含めた使用方法が分かりやすく記載されています。
 - [chaika を擬似3ペインで使用する方法](https://github.com/chaika/chaika/issues/31)
 
