@@ -33,9 +33,3 @@ chaika 1.7.0より導入された検索プラグインについて、その概�
 
 ### [[即時あぼーんの実装|即時あぼーんの実装]]
 スキンにおいて即時あぼーんを実装する方法を解説しています。
-
-### bbs2chreader の仕様について
-まだ chaika の仕様をまとめることができていないため、bbs2chreader Wiki より技術的資料を挙げておきます。chaika では変更されている部分もありますのでご注意ください。
-
-- [ファイルの仕様](http://bbs2ch.sourceforge.jp/?page=FileSpec)
-- [スキンの仕様](http://bbs2ch.sourceforge.jp/?page=SkinSpec)
