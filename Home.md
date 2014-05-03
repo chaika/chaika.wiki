@@ -1,17 +1,22 @@
 # chaika オンラインヘルプ
 
 ## About
-- chaika の使用方法
+- 使用方法などのマニュアル
 - スキン、周辺拡張の作成に役立つ技術的資料
 
 を主に扱う wiki です。
 
-追加して欲しい内容、誤っている内容等ありましたら遠慮無く pull request を送っていただけると幸いです。
+追加して欲しい内容や誤っている内容などがありましたら、遠慮なく編集していただけると幸いです。編集できない/したくない場合には[Issues](https://github.com/chaika/chaika/issues)に投稿するか、スレッドに書き込んでください。
 
 また、ここに無い情報でも [bbs2chreader Wiki](http://bbs2ch.sourceforge.jp/) にはあるかもしれませんので、そちらもご参照ください。
 
 ## ユーザーの方向け
+### マニュアル
 現在準備中です。
+
+### Tips
+- [Tips - chaika / tabunfirefox](http://tabunfirefox.web.fc2.com/tips/chaika.html): 他のアドオンとの組み合わせを含めた使用方法が分かりやすく記載されています。
+- [chaika を擬似3ペインで使用する方法](https://github.com/chaika/chaika/issues/31)
 
 ## 開発者の方向け
 ### [[開発者向けの変更点一覧|開発者向けの変更点一覧]]
