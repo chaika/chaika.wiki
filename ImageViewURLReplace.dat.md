@@ -25,7 +25,9 @@ http://tn-skr\.smilevideo\.jp/smile\?i=\d+  $&      $VIEWER
 ```
 というルールがある場合、`http://www.nicovideo.jp/watch/sm592384`というリンクは`chaika://ivur/http://www.nicovideo.jp/watch/sm592384?dummy_ext=.jpg`というリンクに置き換わります。
 
-chaika は、`chaika://ivur/`で始まるURLにアクセスがあると、自動的に ImageViewURLReplace.dat のルールに基づいて画像本体のURLを取得します。以下の例では、`http://www.nicovideo.jp/watch/sm592384`というリンクであるにも関わらずサムネイル画像がポップアップするようになっていることがわかります。
+chaika は、`chaika://ivur/`で始まるURLにアクセスがあると、ImageViewURLReplace.dat のルールに基づいて画像本体のURLを取得します。
+
+例えば、上記のルールを適用した場合には、以下の画像のように`http://www.nicovideo.jp/watch/sm592384`というリンクにマウスを乗せているにも関わらず、サムネイル画像がポップアップするようになります。
 
 ![ImageViewURLReplace.dat が動作している場面](https://github.com/chaika/chaika/raw/gh-wiki-resources/ivur.png)
 
