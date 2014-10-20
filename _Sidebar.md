@@ -16,7 +16,7 @@
    - [[アカウント|アカウント]]
 - 他専ブラ互換機能
    - [[ImageViewURLReplace.dat|ImageViewURLReplace.dat]]
-   - [[NGFile.txt|NGFile.txt]]
+   - [[NGFiles.txt|NGFiles.txt]]
    - [[kakikomi.txt|kakikomi.txt]]
    - [[AAList.txt|AAList.txt]]
    - [[ReplaceStr.txt|ReplaceStr.txt]]
