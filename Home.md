@@ -4,9 +4,9 @@
 - 使用方法などのマニュアル
 - スキン、関連アドオンの作成に役立つ技術的資料
 
-を主に扱う wiki です。
+についての情報を提供しています。
 
-追加して欲しい内容や誤っている内容などがありましたら、遠慮なく編集していただけると幸いです。Pull Request, [Issues](https://github.com/chaika/chaika/issues)への投稿, スレッドへの書き込みによる加筆修正も大歓迎です。
+追加して欲しい内容や誤っている内容などがありましたら、遠慮なく編集していただけると幸いです。Pull Request, [Issues](https://github.com/chaika/chaika/issues)への投稿, スレッド上での指摘も大歓迎です。
 
 また、ここに無い情報でも [bbs2chreader Wiki](http://bbs2ch.sourceforge.jp/) にはあるかもしれませんので、そちらもご参照ください。
 
@@ -28,7 +28,7 @@
    - [[アカウント|アカウント]]
 - 他専ブラ互換機能
    - [[ImageViewURLReplace.dat|ImageViewURLReplace.dat]]
-   - [[NGFile.txt|NGFile.txt]]
+   - [[NGFiles.txt|NGFiles.txt]]
    - [[kakikomi.txt|kakikomi.txt]]
    - [[AAList.txt|AAList.txt]]
    - [[ReplaceStr.txt|ReplaceStr.txt]]
