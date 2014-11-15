@@ -7,7 +7,7 @@ URL ベースのあぼーん処理では、同じグロ画像を異なったア�
 
 1. ファイルの設置
 
-   chaika フォルダ([Firefox プロファイルフォルダ](https://support.mozilla.org/ja/kb/profiles-where-firefox-stores-user-data)内の chaika という名前のフォルダ) に `NGFiles.txt` という名前のファイルを設置します。
+   [[chaika データフォルダ|chaika データフォルダ]] に `NGFiles.txt` という名前のファイルを設置します。
 
 2. 機能の有効化
 
