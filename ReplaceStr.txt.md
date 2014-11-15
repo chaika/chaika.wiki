@@ -6,8 +6,30 @@ chaika では[[置換マネージャ|置換]]を使うことにより、ReplaceS
 
 ## 読み込める形式
 - [Jane Style/Jane Xeno/V2C/gray 互換形式](http://janesoft.net/janestyle/help/first/ReplaceStr.html)
+```
+<ex|ex2|rx|rx2>置換対象の文字列[TAB]置換文字列[TAB]置換対象[TAB]<n>対象URL/タイトル
+```
+
 - [Jane View 互換形式](http://www31.atwiki.jp/jane_js/pages/24.html)
+```
+置換対象の文字列[TAB]置換後の文字列
+<>置換対象の文字列[TAB]置換後の文字列
+```
+
 - [smorgas-lego-ex/PhantomPain 3 互換形式](http://bbs2ch.sourceforge.jp/uploader/upload.php)
+```
+Jane Style と同じだが、以下が異なる:
+・文字コードは「UTF-8」、改行コードは「CR+LF」
+・「置換対象」に「all」はない
+・ ID は「date」に含まれず、「id」と指定する必要がある
+```
+
+### 詳細な仕様
+- 改行コード: LF, CR, CR+LF
+- 文字コード: Shift_JIS, UTF-8
+- コメント: `;`, `'`, `#`, `//`, `[TAB]<>`, `/<>//` ではじまる行
+- 空行は無視されます
+
 
 ## 手順
 1. [[置換マネージャ|置換]]を開きます。
