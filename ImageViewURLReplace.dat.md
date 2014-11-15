@@ -7,7 +7,7 @@ ImageViewURLReplace.dat とは画像へのアクセス方法を詳細に指定�
 
 1. ファイルの設置
 
-   chaika フォルダ([Firefox プロファイルフォルダ](https://support.mozilla.org/ja/kb/profiles-where-firefox-stores-user-data)内の chaika という名前のフォルダ) に `ImageViewURLReplace.dat` という名前のファイルを設置します。
+   [[chaika データフォルダ|chaika データフォルダ]]に `ImageViewURLReplace.dat` という名前のファイルを設置します。
 
 2. 機能の有効化
 
@@ -28,7 +28,7 @@ http://www\.xxx\.xx\.jp/([^/]+/)((.+/)*)(.*)\.html[TAB]http://www.xxx.xx.jp/$1$2
 - [URLの正規表現] 以外は省略可
    - [画像URLの置換パターン] を省略すると読み込みをブロックします
 - [制御パラメータ] に `$EXTRACT` を指定すると [リファラの置換パターン] が示す URL から画像 URL をスクレイピングして取得するようになります。
-   - その他の制御パラメータ ($VIEWER, $BREAK など) は解釈しません。
+   - その他の制御パラメータ (`$VIEWER`, `$BREAK` など) は解釈しません(無視します)。
 - その他詳細な書式については [Jane Style オンラインヘルプ](http://janesoft.net/janestyle/help/first/ImageViewURLReplace.html) を参照してください。
 
 ## 動作
