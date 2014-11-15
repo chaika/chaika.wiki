@@ -2,6 +2,8 @@ chaika では[[置換マネージャ|置換]]を使うことにより、ReplaceS
 
 一方で、既存の資産を活用するため、ReplaceStr.txt からデータをインポートする機能も備えています。この記事では、ReplaceStr.txt 形式のデータからデータをインポートする方法と、インポート時の注意点について解説します。
 
+※ ReplaceStr.txt 形式からの読み込みは chaika 1.7.2 以上でサポートされている機能です。
+
 ## 読み込める形式
 - [Jane Style/Jane Xeno/V2C/gray 互換形式](http://janesoft.net/janestyle/help/first/ReplaceStr.html)
 - [Jane View 互換形式](http://www31.atwiki.jp/jane_js/pages/24.html)
@@ -9,10 +11,14 @@ chaika では[[置換マネージャ|置換]]を使うことにより、ReplaceS
 
 ## 手順
 1. [[置換マネージャ|置換]]を開きます。
+![置換マネージャ](https://github.com/chaika/chaika/raw/gh-wiki-resources/replacement-manager.png)
+
 2. 画面上部の「ReplaceStr.txt 形式のデータを読み込む...」をクリックします。
 3. 読み込むデータを指定します。
    - **ファイルを指定する場合**は、「参照...」をクリックして ReplaceStr.txt の場所を選択します。正しく選択されるとファイルの内容が下部に表示されます（ここで編集することも可能です）。
    - **直接テキストを貼り付ける場合**は、「テキストを直接指定する」をチェックした上で下部のテキストボックスに記入します。
+![ReplaceStr.txt のインポート画面](https://github.com/chaika/chaika/raw/gh-wiki-resources/replacestr-import.png)
+
 4. 「OK」を押すと変換が行われ、その結果が置換マネージャに追加されます。
 
 ### Tips
