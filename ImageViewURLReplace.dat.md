@@ -15,7 +15,21 @@ ImageViewURLReplace.dat とは画像へのアクセス方法を詳細に指定�
 
 
 ## 書式
-書式については、あらかじめ設置されている`ImageViewURLReplace.dat`内に詳しく書かれていますので、そちらを参照して下さい。原則として[Jane Styleと同様の書式](http://janesoft.net/janestyle/help/first/ImageViewURLReplace.html)を読み込むことができます。
+```
+[URLの正規表現][TAB][画像URLの置換パターン][TAB][リファラの置換パターン][TAB][制御パラメータ][TAB][スクレイピングの正規表現][TAB][ユーザーエージェント]
+
+例:
+http://www\.xxx\.xx\.jp/([^/]+/)((.+/)*)(.*)\.html[TAB]http://www.xxx.xx.jp/$1$2$4.jpg[TAB]http://www.xxx.xx.jp/$1$2$4.html
+```
+
+- 文字コード: UTF-8 (Shift_JIS 形式のファイルは自動的に変換されます)
+- 改行コード: LF, CR, LF+CR のどれでも可
+- コメント: `;`, `'`, `#`, `//` の何れかで始まる行
+- [URLの正規表現] 以外は省略可
+   - [画像URLの置換パターン] を省略すると読み込みをブロックします
+- [制御パラメータ] に `$EXTRACT` を指定すると [リファラの置換パターン] が示す URL から画像 URL をスクレイピングして取得するようになります。
+   - その他の制御パラメータ ($VIEWER, $BREAK など) は解釈しません。
+- その他詳細な書式については [Jane Style オンラインヘルプ](http://janesoft.net/janestyle/help/first/ImageViewURLReplace.html) を参照してください。
 
 ## 動作
 ImageViewURLReplace.dat 内に書かれているルールに合致するリンクがあった場合には、chaika は自動的にそのリンクの先頭に`chaika://ivur`を、末尾に`?dummy_ext=.jpg`を追加します。例えば、
