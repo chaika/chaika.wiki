@@ -27,6 +27,7 @@
    - [[スレッドリダイレクタ|スレッドリダイレクタ]]
 - その他
    - [[アカウント|アカウント]]
+   - [[defaultname.txt & defaultmail.txt|defaultname.txt & defaultmail.txt]]
 - 他専ブラ互換機能
    - [[ImageViewURLReplace.dat|ImageViewURLReplace.dat]]
    - [[NGFiles.txt|NGFiles.txt]]
