@@ -1,5 +1,7 @@
 chaika には[[AA・定型文の挿入機能|AA・定型文]]が搭載されていますが、保存形式は[フォルダとXMLを併せた独自形式](http://d.hatena.ne.jp/fls/20090520)となっています。しかしながら、chaika は Jane 互換の AAList.txt から AA データをインポートすることが可能です。
 
+※ AAList.txt からのデータのインポートは chaika 1.7.0 以降でサポートされている機能です。
+
 ## 書式
 インポート可能な書式は、[Jane Style/Jane Xeno互換の形式](http://www23.atwiki.jp/janexeno/pages/80.html)で記述された AAList.txt のみです。
 
