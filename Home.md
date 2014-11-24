@@ -6,7 +6,7 @@
 
 についての情報を提供しています。
 
-追加して欲しい内容や誤っている内容などがありましたら、遠慮なく編集していただけると幸いです。Pull Request, [Issues](https://github.com/chaika/chaika/issues)への投稿, スレッド上での指摘も大歓迎です。
+追加して欲しい内容や誤っている内容などがありましたら、遠慮なく編集していただければと思います。Pull Request, [Issues](https://github.com/chaika/chaika/issues)への投稿, スレッド上での指摘も大歓迎です。
 
 また、ここに無い情報でも [bbs2chreader Wiki](http://bbs2ch.sourceforge.jp/) にはあるかもしれませんので、そちらもご参照ください。
 
@@ -45,9 +45,9 @@
 ### アンケート・要望など
 - [[2014年11月3日より実施のアンケート結果について|アンケート結果(2014.11.3)]]
 - 既出の要望について
-   - [実装済みの要望一覧](https://github.com/chaika/chaika/issues?q=label%3A%E6%A9%9F%E8%83%BD%E5%90%91%E4%B8%8A+is%3Aissue+is%3Aclosed+label%3Afixed): すでに本体に実装済みの機能一覧です。
+   - [実装済みの要望一覧](https://github.com/chaika/chaika/issues?q=label%3A%E6%A9%9F%E8%83%BD%E5%90%91%E4%B8%8A+is%3Aissue+label%3Afixed+): すでに本体に実装済みの機能一覧です。
    - [実装検討中の要望一覧](https://github.com/chaika/chaika/issues?q=is%3Aissue+is%3Aopen+label%3A%E6%A9%9F%E8%83%BD%E5%90%91%E4%B8%8A+-label%3Afixed): 実装を検討中の要望一覧です。
-   - [実装が見送られた要望一覧](https://github.com/chaika/chaika/issues?q=is%3Aissue+label%3A%22won%27t+fix%22): 実装が見送られた要望一覧です。見送りの理由については各項目をご覧ください。
+   - [実装が見送られた要望一覧](https://github.com/chaika/chaika/issues?q=is%3Aissue+label%3A%22won%27t+fix%22): 実装が見送られた要望一覧です。理由については各項目をご覧ください。
 
 ## 開発者の方向け
 #### [[開発者向けの変更点一覧|開発者向けの変更点一覧]]
