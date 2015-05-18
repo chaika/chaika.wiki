@@ -13,13 +13,17 @@ chaika は設定画面にて BBSMENU の取得元を任意の URL に変更で�
 
 ----
 
-:warning: 1.7.2 以降では、[[chaika データフォルダ|chaika データフォルダ]]内にある outside.xml は読み込まれなくなります。1.7.1 以前にて outside.xml を編集していた場合には、その内容を favorite_boards.xml に移す必要があります。
+:warning: **Note for 1.7.1 or before**
+
+1.7.2 以降では、[[chaika データフォルダ|chaika データフォルダ]]内にある outside.xml は読み込まれなくなります。1.7.1 以前にて outside.xml を編集していた場合には、その内容を favorite_boards.xml に移す必要があります。
 
 ----
 
 ----
 
-:information_source: chaika 1.7.1 以前には直接ファイルを開くメニューがありませんので、以下の手順にて編集してください。
+:information_source: **Note for 1.7.1 or before**
+
+chaika 1.7.1 以前には直接ファイルを開くメニューがありませんので、以下の手順にて編集してください。
 
 1. [[chaika データフォルダ]]を開きます。
 2. outside.xml を開きます。
@@ -40,7 +44,7 @@ chaika は設定画面にて BBSMENU の取得元を任意の URL に変更で�
 ```
 
 ### 2ch.net, open2ch, 2ch.sc の BBSMENU を併せて表示する
-`Require chaika 1.8.0`
+**`Require chaika 1.8.0`**
 
 BBSMENU を複数併せて表示する場合の例です。
 
@@ -68,7 +72,7 @@ BBSMENU を複数併せて表示する場合の例です。
 
 
 ### 2ch.net, open2ch, 2ch.sc の BBSMENU をそれぞれフォルダに格納して表示する
-`Require chaika 1.8.0`
+**`Require chaika 1.8.0`**
 
 複数の BBSMENU を全てフォルダに格納して表示する場合の例です。
 
@@ -110,7 +114,7 @@ BBSMENU の設定値に指定した BBSMENU は、常に最上位階層に展開
 全体を `<bbsmenu>` と `</bbsmenu>` で囲います。その中に以下のタグを書くことで、フォルダ・板などを追加することができます。
 
 ### bbsmenu
-`Require 1.8.0`
+**`Require 1.8.0`**
 
 BBSMENU (板やカテゴリのまとまり) を表します。`src` 属性を指定することで、外部の BBSMENU を読み込むことができます。
 
@@ -159,7 +163,7 @@ BBSMENU (板やカテゴリのまとまり) を表します。`src` 属性を指
 |---|---|
 |title|板のタイトルを表します|
 |url|板の URL を表します|
-|type|板の種類を表します `Obsolete since 1.8.0`|
+|type|板の種類を表します **Obsolete since 1.8.0**|
 
 chaika 1.7.3 以下をお使いの場合には `type` 属性を書く必要があります。以下の中から適切なものを指定してください。
 
@@ -203,7 +207,7 @@ chaika 1.7.3 以下をお使いの場合には `type` 属性を書く必要が�
 
 
 ### separator
-`Require 1.8.0`
+**`Require 1.8.0`**
 
 区切り線を表します。
 
