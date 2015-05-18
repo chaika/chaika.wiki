@@ -17,6 +17,7 @@
 - その他
    - [[アカウント]]
    - [[defaultname.txt & defaultmail.txt]]
+   - [[ログマネージャ]]
 - 他専ブラ互換機能
    - [[ImageViewURLReplace.dat]]
    - [[NGFiles.txt]]
