@@ -4,7 +4,6 @@ chaika は設定画面にて BBSMENU の取得元を任意の URL に変更で�
 - 複数の BBSMENU を合成して表示する
 - 掲示板をフォルダ分けして表示する
 
-
 ## 設定ファイルを開く
 
 以下の手順によりメニューからファイルを開くことができます。
@@ -22,18 +21,96 @@ chaika は設定画面にて BBSMENU の取得元を任意の URL に変更で�
 
 :information_source: chaika 1.7.1 以前には直接ファイルを開くメニューがありませんので、以下の手順にて編集してください。
 
-1. [[chaika データフォルダ|chaika データフォルダ]]を開きます。
+1. [[chaika データフォルダ]]を開きます。
 2. outside.xml を開きます。
 3. 後述の書式に従って編集します。
 
 ----
 
 
+## 例
+### パート速報の板を追加する
+フォルダ・板をそれぞれ手動で追加する場合の例です。
+
+```
+<category title="パート速報">
+   <board title="パート速報VIP" url="http://ex14.vip2ch.com/part4vip/" />
+   <board title="SS速報VIP" url="http://ex14.vip2ch.com/news4ssnip/" />
+</category>
+```
+
+### 2ch.net, open2ch, 2ch.sc の BBSMENU を併せて表示する
+`Require chaika 1.8.0`
+
+BBSMENU を複数併せて表示する場合の例です。
+
+- BBSMENU の設定値: `http://menu.2ch.net/bbsmenu.html`
+- 「chaika に関連する板を自動的に追加する」: ON
+- favorite_boards.xml の内容
+
+```
+<bbsmenu>
+    <category title="open2ch">
+        <bbsmenu src="http://open2ch.net/menu/pc_menu.html" />
+    </category>
+
+    <category title="2ch.sc">
+        <bbsmenu src="http://2ch.sc/bbsmenu.html" charset="Shift_JIS" />
+    </category>
+</bbsmenu>
+```
+
+**表示例**
+
+上から open2ch の BBSMENU, 2ch.sc の BBSMENU, chaika 関連板, 2ch.net の BBSMENU が表示されています。
+
+![Example 1](https://github.com/chaika/chaika/raw/gh-wiki-resources/bbsmenu-example1.png)
+
+
+### 2ch.net, open2ch, 2ch.sc の BBSMENU をそれぞれフォルダに格納して表示する
+`Require chaika 1.8.0`
+
+複数の BBSMENU を全てフォルダに格納して表示する場合の例です。
+
+BBSMENU の設定値に指定した BBSMENU は、常に最上位階層に展開されて表示されます(上記例参照)。これは、BBSMENU のソースが１つの場合には有用ですが、複数の BBSMENU を合成して表示する場合には却って分かりにくく感じるかもしれません。
+
+そのような場合には、無効なURL (例: `http://example.com/`)を指定することで最上位階層に展開される BBSMENU を無くすことができます。
+
+例えば、以下の例は 2ch.net, open2ch, 2ch.sc の BBSMENU をそれぞれフォルダの中に展開し、表示しています。ここで、上の例と違い、2ch.net の BBSMENU が最上位階層に展開されていないことに注意してください。
+
+**記述例**
+
+- BBSMENU の設定値: `http://example.com/` :warning: `about:blank` など `http` プロトコル以外の URL を指定すると正しく動作しません。
+- 「chaika に関連する板を自動的に追加する」: OFF
+- favorite_boards.xml の内容
+
+```
+<bbsmenu>
+    <category title="2ch.net">
+        <bbsmenu src="http://menu.2ch.net/bbsmenu.html" charset="Shift_JIS" />
+    </category>
+
+    <category title="open2ch">
+        <bbsmenu src="http://open2ch.net/menu/pc_menu.html" />
+    </category>
+
+    <category title="2ch.sc">
+        <bbsmenu src="http://2ch.sc/bbsmenu.html" charset="Shift_JIS" />
+    </category>
+</bbsmenu>
+```
+
+**表示例**
+
+![Example 2 (folder closed)](https://github.com/chaika/chaika/raw/gh-wiki-resources/bbsmenu-example2-close.png)
+![Example 2 (folder opened)](https://github.com/chaika/chaika/raw/gh-wiki-resources/bbsmenu-example2-open.png)
+
+
 ## 書式
 全体を `<bbsmenu>` と `</bbsmenu>` で囲います。その中に以下のタグを書くことで、フォルダ・板などを追加することができます。
 
 ### bbsmenu
-`New in 1.8.0`
+`Require 1.8.0`
 
 BBSMENU (板やカテゴリのまとまり) を表します。`src` 属性を指定することで、外部の BBSMENU を読み込むことができます。
 
@@ -62,7 +139,8 @@ BBSMENU (板やカテゴリのまとまり) を表します。`src` 属性を指
 
 なんでも
 
-**例**
+**使用例**
+
 「外部」カテゴリの中に「パート速報」というカテゴリを作成するには以下のようにします。
 
 ```
@@ -98,7 +176,7 @@ chaika 1.7.3 以下をお使いの場合には `type` 属性を書く必要が�
 
 指定できません。
 
-**例**
+**使用例**
 
 「パート速報」カテゴリ内に「パート速報VIP」と「SS速報VIP」を表示するには以下のようにします。
 
@@ -120,12 +198,12 @@ chaika 1.7.3 以下をお使いの場合には `type` 属性を書く必要が�
 |url|スレッドの URL を表します|
 
 **子要素**
+
 指定できません。
 
 
-
 ### separator
-`New in 1.8.0`
+`Require 1.8.0`
 
 区切り線を表します。
 
@@ -136,79 +214,3 @@ chaika 1.7.3 以下をお使いの場合には `type` 属性を書く必要が�
 **子要素**
 
 指定できません。
-
-
-## 活用例
-### パート速報の板を追加する
-**記述例**
-- favorite_boards.xml の内容
-
-```
-<category title="パート速報">
-   <board title="パート速報VIP" url="http://ex14.vip2ch.com/part4vip/" type="0" />
-   <board title="SS速報VIP" url="http://ex14.vip2ch.com/news4ssnip/" type="0" />
-</category>
-```
-※ chaika 1.8.0 以降では `type` 属性をつける必要はありません。
-
-### 2ch.net, open2ch, 2ch.sc の BBSMENU をそれぞれ表示する
-`Require chaika 1.8.0`
-
-**記述例**
-
-- BBSMENU の設定値: `http://menu.2ch.net/bbsmenu.html`
-- 「chaika に関連する板を自動的に追加する」: ON
-- favorite_boards.xml の内容
-
-```
-<bbsmenu>
-    <category title="open2ch">
-        <bbsmenu src="http://open2ch.net/menu/pc_menu.html" />
-    </category>
-
-    <category title="2ch.sc">
-        <bbsmenu src="http://2ch.sc/bbsmenu.html" charset="Shift_JIS" />
-    </category>
-</bbsmenu>
-```
-
-**表示例**
-
-上から open2ch の BBSMENU, 2ch.sc の BBSMENU, chaika 関連板, 2ch.net の BBSMENU が表示されています。
-
-![Example 1](https://github.com/chaika/chaika/raw/gh-wiki-resources/bbsmenu-example1.png)
-
-
-### 2ch.net, open2ch, 2ch.sc の BBSMENU をそれぞれフォルダに格納して表示する
-`Require chaika 1.8.0`
-
-BBSMENU の設定値に指定した BBSMENU は、常に最上位階層に展開されて表示されるため(上記例参照)、複数の BBSMENU を合成して表示する場合には却って分かりにくく感じるかもしれません。そのような場合には、BBSMENU の設定値に関係ないURL (例: `http://example.com/`)を指定することで、最上位階層に展開される BBSMENU を無くすことができます。
-
-例えば、以下の例は 2ch.net, open2ch, 2ch.sc の BBSMENU をそれぞれフォルダの中に展開し、表示しています。ここで、上の例と違い、2ch.net の BBSMENU が最上位階層に展開されていないことに注意してください。
-
-**記述例**
-
-- BBSMENU の設定値: `http://example.com/` :warning: `about:blank` など `http` プロトコル以外の URL を指定すると正しく動作しません。
-- 「chaika に関連する板を自動的に追加する」: OFF
-- favorite_boards.xml の内容
-
-```
-<bbsmenu>
-    <category title="2ch.net">
-        <bbsmenu src="http://menu.2ch.net/bbsmenu.html" charset="Shift_JIS" />
-    </category>
-
-    <category title="open2ch">
-        <bbsmenu src="http://open2ch.net/menu/pc_menu.html" />
-    </category>
-
-    <category title="2ch.sc">
-        <bbsmenu src="http://2ch.sc/bbsmenu.html" charset="Shift_JIS" />
-    </category>
-</bbsmenu>
-```
-
-**表示例**
-
-![Example 2 (folder closed)](https://github.com/chaika/chaika/raw/gh-wiki-resources/bbsmenu-example2-close.png)
-![Example 2 (folder opened)](https://github.com/chaika/chaika/raw/gh-wiki-resources/bbsmenu-example2-open.png)
