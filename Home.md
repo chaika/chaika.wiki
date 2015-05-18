@@ -13,29 +13,31 @@
 
 ## ユーザーの方向け
 ### マニュアル
+## ユーザー向け
+### マニュアル
 - [[板一覧|板一覧]]
-   - [[外部板|外部板]]
-   - [[検索プラグイン|検索プラグイン]]
-- [[スレッド一覧|スレッド一覧]]
-- [[スレッド表示|スレッド表示]]
-   - [[スキン|スキン]]
-   - [[書き込み|書き込み]]
-   - [[あぼーん・ハイライト|あぼーん・ハイライト]]
-   - [[置換|置換]]
-   - [[AA・定型文|AA・定型文]]
-   - [[スレッドリダイレクタ|スレッドリダイレクタ]]
+   - [[BBSMENUの編集]]
+   - [[検索プラグイン]]
+- [[スレッド一覧]]
+- [[スレッド表示]]
+   - [[スキン]]
+   - [[書き込み]]
+   - [[あぼーん・ハイライト]]
+   - [[置換]]
+   - [[AA・定型文]]
+   - [[スレッドリダイレクタ]]
 - ブラウザとの統合
    - [[コンテキストメニュー・ツールバーボタン|chaikaメニュー]]
-   - [[スレッドリダイレクタ|スレッドリダイレクタ]]
+   - [[スレッドリダイレクタ]]
 - その他
-   - [[アカウント|アカウント]]
-   - [[defaultname.txt & defaultmail.txt|defaultname.txt & defaultmail.txt]]
+   - [[アカウント]]
+   - [[defaultname.txt & defaultmail.txt]]
 - 他専ブラ互換機能
-   - [[ImageViewURLReplace.dat|ImageViewURLReplace.dat]]
-   - [[NGFiles.txt|NGFiles.txt]]
-   - [[kakikomi.txt|kakikomi.txt]]
-   - [[AAList.txt|AAList.txt]]
-   - [[ReplaceStr.txt|ReplaceStr.txt]]
+   - [[ImageViewURLReplace.dat]]
+   - [[NGFiles.txt]]
+   - [[kakikomi.txt]]
+   - [[AAList.txt]]
+   - [[ReplaceStr.txt]]
 
 ※順次執筆予定です。
 
