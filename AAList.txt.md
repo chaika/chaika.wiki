@@ -20,5 +20,6 @@ AAList.txt からのデータのインポートは chaika 1.7.0 にて導入さ�
  ![Step 2](https://github.com/chaika/chaika/raw/gh-wiki-resources/aalist-step2.png)
 
 3. ファイル選択画面が表示されるので、読み込みたい AAList.txt を選択します。
-4. 「AAList.txt」というフォルダの下に各AAが読み込まれます。  
-![Step 4](https://github.com/chaika/chaika/raw/gh-wiki-resources/aalist-step4.png)
+4. 「AAList.txt」というフォルダの下に各AAが読み込まれます。
+
+ ![Step 4](https://github.com/chaika/chaika/raw/gh-wiki-resources/aalist-step4.png)
