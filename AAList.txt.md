@@ -11,11 +11,13 @@ AAList.txt からのデータのインポートは chaika 1.7.0 にて導入さ�
 インポート可能な書式は、[Jane Style/Jane Xeno互換の形式](http://www23.atwiki.jp/janexeno/pages/80.html)で記述された AAList.txt のみです。
 
 ## インポート方法
-1. [[AAマネージャ|AA・定型文]]を開きます。  
-![Step 1](https://github.com/chaika/chaika/raw/gh-wiki-resources/aalist-step1.png)
+1. [[AAマネージャ|AA・定型文]]を開きます。
+
+ ![Step 1](https://github.com/chaika/chaika/raw/gh-wiki-resources/aalist-step1.png)
 
 2. 「ツール」から「AAList.txt の読み込み...」を選択します。  
-![Step 2](https://github.com/chaika/chaika/raw/gh-wiki-resources/aalist-step2.png)
+
+ ![Step 2](https://github.com/chaika/chaika/raw/gh-wiki-resources/aalist-step2.png)
 
 3. ファイル選択画面が表示されるので、読み込みたい AAList.txt を選択します。
 4. 「AAList.txt」というフォルダの下に各AAが読み込まれます。  
