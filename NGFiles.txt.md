@@ -36,16 +36,16 @@ VJPH6HS5UHR5LQN1NPA92AB773=*グロ
 - 文字コード: UTF-8 (Shift_JIS で記述されたファイルは自動的に変換されます)
 - ハッシュ値は MD5 をスクランブルした NGFiles.txt 独自のものです。
 Jane 系向けの NGFiles.txt 編集ソフトを利用することで求められるほか、
-以下のコードをブラウザーコンソールにて実行することで求めることも可能です。
+以下のコードを[ブラウザーコンソール](https://developer.mozilla.org/ja/docs/Tools/Browser_Console)にて実行することで求めることも可能です。
 
 ```
-var url = "ブロックしたい画像のURL";
-var obj = {};
-Components.utils.import("resource://chaika-modules/ChaikaHttpController.js", obj);
-var chc = obj.ChaikaHttpController;
+let url = "https://www.google.com/images/errors/logo_sm_2.png";
+let { ChaikaHttpController: chc } = Cu.import('resource://chaika-modules/ChaikaHttpController.js', {});
 chc._startup();
-var md5 = chc.ngfiles._getMD5(Services.io.newURI(url, null, null));
-var hash = chc.ngfiles._getHash(md5);
+
+let md5 = chc.ngfiles._getMD5(Services.io.newURI(url, null, null));
+let hash = chc.ngfiles._getHash(md5);
+
 Services.console.logStringMessage("The hash of " + url + " is " + hash);
 chc._quit();
 ```
