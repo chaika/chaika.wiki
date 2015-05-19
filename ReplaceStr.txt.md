@@ -4,10 +4,11 @@ chaika では[[置換マネージャ|置換]]を使うことにより、ReplaceS
 
 この記事では、ReplaceStr.txt 形式のデータをインポートする方法と、変換時の注意点について解説します。
 
-
-**◆ New in chaika 1.7.2**  
+----
+:information_source: **New in chaika 1.7.2**  
 ReplaceStr.txt 形式からの読み込みは chaika 1.7.2 以上でサポートされている機能です。
 
+----
 
 ## 読み込める形式
 - [Jane Style/Jane Xeno/V2C/gray 互換形式](http://janesoft.net/janestyle/help/first/ReplaceStr.html)
